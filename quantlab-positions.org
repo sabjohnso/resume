@@ -1,0 +1,8 @@
+** [[https://www.quantlab.com][Quantlab]]
+| Title                | Organization                    | Period         |
+|----------------------+---------------------------------+----------------|
+| *Software Developer* | Quant-Dev                       | 2026 - Present |
+| *Software Developer* | Core Research                   | 2024 - 2026    |
+| *Software Developer* | Futures Engineering/Alpha-Recon | 2023 - 2024    |
+| *Software Developer* | Flex-Dev                        | 2022 - 2023    |
+| *Software Developer* | HPC/Edge-Dev                    | 2021 - 2022    |
