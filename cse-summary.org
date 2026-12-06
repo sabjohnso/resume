@@ -1,11 +1,13 @@
 * Professional Summary
-As a seasoned software developer and computational scientist, I
-specialize in developing performance-critical software for
-low-latency, high-performance, and high-throughput applications. With
-decades of experience working on both sides of the research and software
-development divide, I possess a distinctive capability to tackle complex
-challenges that span these domains. My expertise is particularly
-deep in numerical analysis, which is often a fundamental component
-in performance critical problems. My unique blend of experience and
-skills enables me to effectively address issues throughout the
-research-development spectrum, ensuring comprehensive solutions.
+I am a computational scientist and software developer who builds
+performance-critical software for the modeling and simulation of
+physical systems. Across two decades in the energy industry,
+engineering consulting, and national laboratory research, I developed
+multi-physics solvers, mathematical models, and numerical methods for
+problems that include multiphase flow, heat transfer with phase
+change, and hydraulic fracturing. My expertise is particularly deep in
+numerical analysis and high-performance computing. Most recently, at
+Quantlab, I applied the same skills to low-latency trading systems and
+to machine learning in production. With a Ph.D. in Engineering Systems
+and a specialty in thermo-fluid systems, I work effectively on both
+sides of the divide between research and software development.

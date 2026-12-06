@@ -4,10 +4,10 @@
 | *Computational Fluids Scientist* | Upstream Integrated Solutions | 2020-2021 |
 | *Advanced HPC Developer*         | High Performance Computing    | 2016-2019 |
 
- - Developed software solutions for the numerical simulating turbidity
-   currents with extensions to the hyperbolic shallow water equations
-   for a comprehensive modeling of the formation of abyssal fans to
-   significantly advancing ExxonMobil's understanding of process
+ - Developed software solutions for the numerical simulation of
+   turbidity currents with extensions to the hyperbolic shallow water
+   equations for a comprehensive modeling of the formation of abyssal
+   fans to significantly advance ExxonMobil's understanding of process
    stratigraphy.
 
  - Engineered a C++ static reflection library enabling automatic interfacing
