@@ -1,10 +1,10 @@
-** [[https://www.quantlab.com][Quantlab]]
-| Title                | Organization                        | Period         |
-|----------------------+-------------------------------------+----------------|
-| *Software Developer* | Core Research                       | 2024 - Present |
-| *Software Developer* | Futures Engineering/Alpha-Recon     | 2023 - 2024    |
-| *Software Developer* | Engineering Modeling and Simulation | 2022 - 2023    |
-| *Software Developer* | HPC/Edge-Dev                        | 2021 - 2022    |
+#+INCLUDE: quantlab-positions.org
+
+ - Implemented low-latency machine learning modeling techniques for
+   the production equities trade system with the Quant-Dev team.
+
+ - Contributed to the build-out of the International ETF trade system
+   with the Core Research team.
 
  - Integrated ML frameworks into the trading platform, showcasing deep
    learning models for limit order book analysis with the Core
