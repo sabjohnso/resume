@@ -5,27 +5,29 @@
 | *Technical Advisor*                | Software Architecture & Design Team | 2012-2014 |
 | *Principal Technical Professional* | Engineering Modeling and Simulation | 2010-2012 |
 
- - Spearheaded the design and development of a high-performance
-   simulation system tailored for integrating diverse, tightly coupled
-   physical phenomena. Introduced a modular architecture that isolated
-   individual model components from each other and from the system's
-   solver, enhancing independent module development for various
-   physical systems. This strategic decoupling significantly bolstered
-   maintainability and paved the way for the agile evolution of
+ - Designed and developed a high-performance simulation system in C tailored
+   for integrating disparate, yet tightly coupled physical phenomena,
+   and introduced a modular architecture that isolated individual
+   model components from each other and from the system's solver,
+   enhancing independent module development for various physical
+   systems. This strategic decoupling significantly bolstered
+   maintainability and paved the way for the maintainable evolution of
    projects leveraging the system.
 
- - Engineered sophisticated mathematical models to simulate intricate
-   physical systems pertinent to hydraulic fracturing and other
-   production enhancement techniques. Innovated algorithms for the
-   automated classification and index reduction of
-   differential-algebraic equation systems, alongside creating a
-   comprehensive library for automatic differentiation.
+ - Engineered mathematical models to simulate intricate physical
+   systems pertinent to hydraulic fracturing and other  production
+   enhancement techniques in C and C++.
+
+ - Developed novel algorithms for the automated classification and
+   index reduction of differential-algebraic equation systems,
+   alongside  the development of a comprehensive library for automatic
+   differentiation.
 
  - Implemented advanced algorithmic enhancements, parallelization
    strategies, compiler parameter optimization, and fine-grained
-   performance tuning techniques to elevate existing models and solver
+   performance tuning techniques to improve existing model and solver
    efficiencies. Achievements include dramatically reducing processing
-   times and memory demands by orders of magnitude, setting new
+   times and memory demands by multiple orders of magnitude, setting new
    performance benchmarks.
 
  - Actively contributed to elevating organizational standards by
@@ -39,4 +41,5 @@
    data analytics projects, enhancing the assessment of well
    stimulation effectiveness. This interdisciplinary approach
    facilitated the extraction of actionable insights from unstructured
-   data, adding value to strategic decision-making processes.
+   government mandated data filing, adding value to strategic
+   decision-making processes.

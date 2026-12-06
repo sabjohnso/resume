@@ -18,5 +18,3 @@
 #+INCLUDE: computing-skills.org
 
 #+INCLUDE: education.org
-
-#+INCLUDE: publications.org

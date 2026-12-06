@@ -1,25 +1,33 @@
 ** [[https://www.exxonmobil.com][ExxonMobil]]
-| Title                            | Organization                  | Period       |
-|----------------------------------+-------------------------------+--------------|
-| *Computational Fluids Scientist* | Upstream Integrated Solutions | 2020-2021    |
-| *Andvanced HPC Developer*        | High Performance Computing    | 2016-2019    |
+| Title                            | Organization                  |    Period |
+|----------------------------------+-------------------------------+-----------|
+| *Computational Fluids Scientist* | Upstream Integrated Solutions | 2020-2021 |
+| *Advanced HPC Developer*         | High Performance Computing    | 2016-2019 |
+
+ - Developed software solutions for the numerical simulating turbidity
+   currents with extensions to the hyperbolic shallow water equations
+   for a comprehensive modeling of the formation of abyssal fans to
+   significantly advancing ExxonMobil's understanding of process
+   stratigraphy.
 
  - Engineered a C++ static reflection library enabling automatic interfacing
    of C++ applications with Python and Matlab, facilitating seamless
-   integration and enhancing cross-platform functionality.
+   integration and enhancing cross-platform capabilities for
+   ExxonMobil's turbidity current simulation software.
+
+ - Designed an improved format for the sediment data produced by the
+   simulation of turbidity currents to drastically reduce the storage
+   costs of the data.
 
  - Developed a cutting-edge modeling and simulation abstraction system
    alongside a declarative domain-specific language (DSL) for partial
    differential equations (PDEs) and stencil computations, utilizing
    [[https://clang.llvm.org/][Clang/LLVM]] and [[https://racket-lang.org/][Racket]].
 
- - Pioneered software solutions for simulating turbidity currents,
-   significantly advancing understanding of process stratigraphy.
-
  - Created a novel vectorization strategy that resolved the contention
    between the vectorization and data locality, markedly improving
    computational efficiency.
 
- - Led comprehensive analysis and optimization of proprietary seismic
-   imaging and inversion software, enhancing the utilization of the
-   HPC systems.
+ - Led comprehensive profiling, analysis and optimization of both
+   ray-based and wave-based seismic imaging and inversion software,
+   enhancing the utilization of the HPC systems.

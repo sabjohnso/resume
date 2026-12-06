@@ -3,11 +3,14 @@
 |-------------------------------+---------------------------------------------+-----------|
 | *Graduate Research Assistant* | Computational and Computer Science Division | 2000-2001 |
 
- - Collaborated within a multidisciplinary team on the creation of a
+ - Collaborated within a multidisciplinary team on the development of a
    comprehensive multi-physics solver, designed to accurately simulate
-   large-scale casting processes. This involved integrating various
-   physical models to predict the complex interactions during casting,
-   enhancing predictive capabilities and simulation fidelity.
+   casting processes specific to the defense industry. This involved
+   the numerical modeling of interfacial fluid flow, heat transfer
+   with phase change, chemistry, electromagnetics, solid mechanics,
+   all integrated to predict their complex interactions during casting
+   processes, enhancing the predictive capabilities of the lab and
+   simulation fidelity.
 
  - Conducted innovative research aimed at eliminating grid-induced
    anisotropy, ensuring more accurate and reliable simulations. This

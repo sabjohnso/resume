@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2024-04-07 Sun 21:18 -->
+<!-- 2024-09-15 Sun 20:06 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Samuel B. Johnson, Ph.D.</title>
@@ -216,9 +216,9 @@
 </tbody>
 </table>
 
-<div id="outline-container-org25ac094" class="outline-2">
-<h2 id="org25ac094">Professional Summary</h2>
-<div class="outline-text-2" id="text-org25ac094">
+<div id="outline-container-orge06fd93" class="outline-2">
+<h2 id="orge06fd93">Professional Summary</h2>
+<div class="outline-text-2" id="text-orge06fd93">
 <p>
 As a seasoned software developer and computational scientist, I
 specialize in developing performance-critical software for
@@ -234,13 +234,13 @@ research-development spectrum, ensuring comprehensive solutions.
 </div>
 </div>
 
-<div id="outline-container-org61d4ffb" class="outline-2">
-<h2 id="org61d4ffb">Work History</h2>
-<div class="outline-text-2" id="text-org61d4ffb">
+<div id="outline-container-org3755dc2" class="outline-2">
+<h2 id="org3755dc2">Work History</h2>
+<div class="outline-text-2" id="text-org3755dc2">
 </div>
-<div id="outline-container-orgb5676e6" class="outline-3">
-<h3 id="orgb5676e6"><a href="https://www.quantlab.com">Quantlab</a></h3>
-<div class="outline-text-3" id="text-orgb5676e6">
+<div id="outline-container-org14a8fe7" class="outline-3">
+<h3 id="org14a8fe7"><a href="https://www.quantlab.com">Quantlab</a></h3>
+<div class="outline-text-3" id="text-org14a8fe7">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -286,31 +286,39 @@ research-development spectrum, ensuring comprehensive solutions.
 </table>
 
 <ul class="org-ul">
-<li>Played a pivotal role in integrating various machine learning
+<li>I played a central role in the integration of various machine learning
 frameworks into Quantlab's cutting-edge trading/research platform,
-enhancing its research-to-production functionality. Demonstrated the
-platform's capabilities by developing agnostic deep learning models for
-pricemovement prediction through limit order book data.</li>
+including PyTorch and LightGBM, with the capability of compiling
+models to highly optimized binaries for low-latency inference
+during trading, enhancing the platform's research-to-production
+capabilities.e</li>
+
+<li>Demonstrated the capabilities Quantlab's trading/research platform
+with PyTorch integration by developing instrument agnostic deep
+learning models for price movement prediction through limit order
+book data.</li>
 
 <li>Overhauled the model engine of Quantlab's newest trading and
 research platform, focusing on improving calculation accuracy,
-consistency, and performance visibility. This enabled more
-effective performance optimization and ensured the verifiability of
-research calculations.</li>
+consistency, and performance visibility, to enabled more
+effective profiling and performance optimization, and to ensured
+the verifiability research calculations.</li>
 
-<li>Authored a Python library compatible with the <code>Executor</code> protocol
-from the <code>concurrent.futures</code> module, facilitating efficient data
-sampling, fitting, and simulation workflows, sometimes composed of
-nearly a million tasks. Optimized the model fitting process,
-cutting down time to one-third of the original and achieving peak
-data read rates over 600 GB/s.</li>
+<li>Authored a package implementing the <code>Executor</code> protocol from
+Python's <code>concurrent.futures</code> module for offloading tasks from
+Quantlab's trading/research platform to its HPC systems for efficient
+sampling, fitting, and simulation workflows.</li>
 
-<li>Developed low-latency C++ feed handlers for multiple US equity
+<li>Optimized the IO for Quantlab's research platform, achieving a 66%
+reduction in the execution time of research workflows with reading
+rates exceeding 600GB/s on Quantlab's Vast file system.</li>
+
+<li>Developed low-latency C++ market feed handlers for multiple US equity
 exchanges and designed adapters to integrate modern feed handlers
 with legacy systems, significantly improving data processing speed
 and reliability.</li>
 
-<li>Implemented data aggregation and processing pipelines using Python
+<li>Implemented and improved data aggregation and processing pipelines using Python
 and C++. Designed and developed a unique application for the
 isomorphic transformation of binary protocol specifications across
 multiple proprietary DSLs and JSON, employing Racket for the
@@ -319,9 +327,9 @@ implementation.</li>
 </div>
 </div>
 
-<div id="outline-container-orgfe64507" class="outline-3">
-<h3 id="orgfe64507"><a href="https://www.exxonmobil.com">ExxonMobil</a></h3>
-<div class="outline-text-3" id="text-orgfe64507">
+<div id="outline-container-orgd59f278" class="outline-3">
+<h3 id="orgd59f278"><a href="https://www.exxonmobil.com">ExxonMobil</a></h3>
+<div class="outline-text-3" id="text-orgd59f278">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -347,7 +355,7 @@ implementation.</li>
 </tr>
 
 <tr>
-<td class="org-left"><b>Andvanced HPC Developer</b></td>
+<td class="org-left"><b>Advanced HPC Developer</b></td>
 <td class="org-left">High Performance Computing</td>
 <td class="org-right">2016-2019</td>
 </tr>
@@ -355,32 +363,40 @@ implementation.</li>
 </table>
 
 <ul class="org-ul">
+<li>Developed software solutions for the numerical simulating turbidity
+currents with extensions to the hyperbolic shallow water equations
+for a comprehensive modeling of the formation of abyssal fans to
+significantly advancing ExxonMobil's understanding of process
+stratigraphy.</li>
+
 <li>Engineered a C++ static reflection library enabling automatic interfacing
 of C++ applications with Python and Matlab, facilitating seamless
-integration and enhancing cross-platform functionality.</li>
+integration and enhancing cross-platform capabilities for
+ExxonMobil's turbidity current simulation software.</li>
+
+<li>Designed an improved format for the sediment data produced by the
+simulation of turbidity currents to drastically reduce the storage
+costs of the data.</li>
 
 <li>Developed a cutting-edge modeling and simulation abstraction system
 alongside a declarative domain-specific language (DSL) for partial
 differential equations (PDEs) and stencil computations, utilizing
 <a href="https://clang.llvm.org/">Clang/LLVM</a> and <a href="https://racket-lang.org/">Racket</a>.</li>
 
-<li>Pioneered software solutions for simulating turbidity currents,
-significantly advancing understanding of process stratigraphy.</li>
-
 <li>Created a novel vectorization strategy that resolved the contention
 between the vectorization and data locality, markedly improving
 computational efficiency.</li>
 
-<li>Led comprehensive analysis and optimization of proprietary seismic
-imaging and inversion software, enhancing the utilization of the
-HPC systems.</li>
+<li>Led comprehensive profiling, analysis and optimization of both
+ray-based and wave-based seismic imaging and inversion software,
+enhancing the utilization of the HPC systems.</li>
 </ul>
 </div>
 </div>
 
-<div id="outline-container-org704f92c" class="outline-3">
-<h3 id="org704f92c"><a href="http://www.halliburton.com">Halliburton Energy Services, Inc</a></h3>
-<div class="outline-text-3" id="text-org704f92c">
+<div id="outline-container-orgc1b8755" class="outline-3">
+<h3 id="orgc1b8755"><a href="http://www.halliburton.com">Halliburton Energy Services, Inc</a></h3>
+<div class="outline-text-3" id="text-orgc1b8755">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -420,27 +436,29 @@ HPC systems.</li>
 </table>
 
 <ul class="org-ul">
-<li>Spearheaded the design and development of a high-performance
-simulation system tailored for integrating diverse, tightly coupled
-physical phenomena. Introduced a modular architecture that isolated
-individual model components from each other and from the system's
-solver, enhancing independent module development for various
-physical systems. This strategic decoupling significantly bolstered
+<li>Designed and developed a high-performance simulation system in C tailored
+for integrating disparate, yet tightly coupled physical phenomena,
+and introduced a modular architecture that isolated individual
+model components from each other and from the system's solver,
+enhancing independent module development for various physical
+systems. This strategic decoupling significantly bolstered
 maintainability and paved the way for the agile evolution of
 projects leveraging the system.</li>
 
 <li>Engineered sophisticated mathematical models to simulate intricate
 physical systems pertinent to hydraulic fracturing and other
-production enhancement techniques. Innovated algorithms for the
-automated classification and index reduction of
-differential-algebraic equation systems, alongside creating a
-comprehensive library for automatic differentiation.</li>
+production enhancement techniques in C and C++.</li>
+
+<li>Developed novel algorithms for the automated classification and
+index reduction of differential-algebraic equation systems,
+alongside  the development of a comprehensive library for automatic
+differentiation.</li>
 
 <li>Implemented advanced algorithmic enhancements, parallelization
 strategies, compiler parameter optimization, and fine-grained
-performance tuning techniques to elevate existing models and solver
+performance tuning techniques to improve existing model and solver
 efficiencies. Achievements include dramatically reducing processing
-times and memory demands by orders of magnitude, setting new
+times and memory demands by multiple orders of magnitude, setting new
 performance benchmarks.</li>
 
 <li>Actively contributed to elevating organizational standards by
@@ -454,14 +472,15 @@ excellence and innovation among computational scientists.</li>
 data analytics projects, enhancing the assessment of well
 stimulation effectiveness. This interdisciplinary approach
 facilitated the extraction of actionable insights from unstructured
-data, adding value to strategic decision-making processes.</li>
+government mandated data filing, adding value to strategic
+decision-making processes.</li>
 </ul>
 </div>
 </div>
 
-<div id="outline-container-org711a12e" class="outline-3">
-<h3 id="org711a12e"><a href="http://www.cd-adapco.com/">Analysis and Design Applications Company (CD-adapco)</a></h3>
-<div class="outline-text-3" id="text-org711a12e">
+<div id="outline-container-orgcc40231" class="outline-3">
+<h3 id="orgcc40231"><a href="http://www.cd-adapco.com/">Analysis and Design Applications Company (CD-adapco)</a></h3>
+<div class="outline-text-3" id="text-orgcc40231">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -496,24 +515,25 @@ data, adding value to strategic decision-making processes.</li>
 
 <ul class="org-ul">
 <li>Delivered expert consulting services in thermal and fluid analysis
-across pivotal sectors, including automotive, marine, nuclear, and
-oil &amp; gas. Utilized CD-adapco's cutting-edge software and leveraged
-a variety of high-performance computing clusters to address and
-solve complex engineering challenges.</li>
+across multiple industries, including automotive, marine, nuclear, and
+oil &amp; gas. Utilized CD-adapco's cutting-edge numerical simulation
+software and leveraged a variety of high-performance computing
+clusters to solve complex engineering challenges.</li>
 
 <li>Spearheaded the integration of client-specific and third-party
 software solutions with CD-adapco's advanced solvers, enhancing
-tool interoperability and computational capabilities.</li>
+tool interoperability and computational capabilities, using C++, C
+and Fortran.</li>
 
 <li>Engineered bespoke numerical models tailored to specific project
-requirements using C++ and Fortran as dictated by client needs.</li>
+requirements using C++, C and Fortran as dictated by client needs.</li>
 </ul>
 </div>
 </div>
 
-<div id="outline-container-org08f0350" class="outline-3">
-<h3 id="org08f0350"><a href="http://ucdavis.edu/">University of California, Davis</a></h3>
-<div class="outline-text-3" id="text-org08f0350">
+<div id="outline-container-orge4294d4" class="outline-3">
+<h3 id="orge4294d4"><a href="http://ucdavis.edu/">University of California, Davis</a></h3>
+<div class="outline-text-3" id="text-orge4294d4">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -553,10 +573,11 @@ processing, fire suppression, and contagion spreading. This work
 pushed the boundaries of current understanding and contributed to
 advancements in each application area.</li>
 
-<li>Supervised and mentored undergraduate students in research projects
-related to multiphase fluid flow simulations. Guided students
-through project planning, execution, and analysis, fostering their
-academic growth and research capabilities.</li>
+<li>Supervised and mentored graduate and undergraduate students in
+research projects related to multiphase fluid flow
+simulations. Guided students through project planning, execution,
+and analysis, fostering their academic growth and research
+capabilities.</li>
 
 <li>Taught introductory courses in thermodynamics and fluid dynamics,
 delivering complex concepts in an accessible and engaging
@@ -566,9 +587,9 @@ enhance student understanding and interest in the subjects.</li>
 </div>
 </div>
 
-<div id="outline-container-org845cd21" class="outline-3">
-<h3 id="org845cd21"><a href="http://www.lanl.gov">Los Alamos National Laboratory</a></h3>
-<div class="outline-text-3" id="text-org845cd21">
+<div id="outline-container-org9cd8580" class="outline-3">
+<h3 id="org9cd8580"><a href="http://www.lanl.gov">Los Alamos National Laboratory</a></h3>
+<div class="outline-text-3" id="text-org9cd8580">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -596,11 +617,14 @@ enhance student understanding and interest in the subjects.</li>
 </table>
 
 <ul class="org-ul">
-<li>Collaborated within a multidisciplinary team on the creation of a
+<li>Collaborated within a multidisciplinary team on the development of a
 comprehensive multi-physics solver, designed to accurately simulate
-large-scale casting processes. This involved integrating various
-physical models to predict the complex interactions during casting,
-enhancing predictive capabilities and simulation fidelity.</li>
+casting processes specific to the defense industry. This involved
+the numerical modeling of interfacial fluid flow, heat transfer
+with phase change, chemistry, electromagnetics, solid mechanics,
+all integrated to predict their complex interactions during casting
+processes, enhancing the predictive capabilities of the lab and
+simulation fidelity.</li>
 
 <li>Conducted innovative research aimed at eliminating grid-induced
 anisotropy, ensuring more accurate and reliable simulations. This
@@ -617,9 +641,9 @@ interfaces with high fidelity.</li>
 </div>
 </div>
 
-<div id="outline-container-org8535108" class="outline-3">
-<h3 id="org8535108"><a href="https://www.mines.edu/">Colorado School of Mines</a></h3>
-<div class="outline-text-3" id="text-org8535108">
+<div id="outline-container-org95d10bb" class="outline-3">
+<h3 id="org95d10bb"><a href="https://www.mines.edu/">Colorado School of Mines</a></h3>
+<div class="outline-text-3" id="text-org95d10bb">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
 
@@ -689,13 +713,13 @@ properties.
 </div>
 </div>
 
-<div id="outline-container-orga5f2734" class="outline-2">
-<h2 id="orga5f2734">Computing Skills</h2>
-<div class="outline-text-2" id="text-orga5f2734">
+<div id="outline-container-org586fbe0" class="outline-2">
+<h2 id="org586fbe0">Computing Skills</h2>
+<div class="outline-text-2" id="text-org586fbe0">
 </div>
-<div id="outline-container-org17ae99e" class="outline-3">
-<h3 id="org17ae99e">Programming Languages</h3>
-<div class="outline-text-3" id="text-org17ae99e">
+<div id="outline-container-org633df9b" class="outline-3">
+<h3 id="org633df9b">Programming Languages</h3>
+<div class="outline-text-3" id="text-org633df9b">
 <dl class="org-dl">
 <dt>Native Languages</dt><dd>- C++ (modern), C, Fortran (77 and recent standards)</dd>
 
@@ -707,9 +731,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-org1e59352" class="outline-3">
-<h3 id="org1e59352">Machine Learning Frameworks and Libraries</h3>
-<div class="outline-text-3" id="text-org1e59352">
+<div id="outline-container-orgecc94d1" class="outline-3">
+<h3 id="orgecc94d1">Machine Learning Frameworks and Libraries</h3>
+<div class="outline-text-3" id="text-orgecc94d1">
 <ul class="org-ul">
 <li>PyTorch</li>
 <li>TensorFlow</li>
@@ -719,9 +743,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-org4202d73" class="outline-3">
-<h3 id="org4202d73">Containerization</h3>
-<div class="outline-text-3" id="text-org4202d73">
+<div id="outline-container-org5d814f1" class="outline-3">
+<h3 id="org5d814f1">Containerization</h3>
+<div class="outline-text-3" id="text-org5d814f1">
 <ul class="org-ul">
 <li>Docker</li>
 <li>Singularity (Apptainer)</li>
@@ -729,9 +753,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-orga989901" class="outline-3">
-<h3 id="orga989901">Parallel Computing Frameworks and libraries</h3>
-<div class="outline-text-3" id="text-orga989901">
+<div id="outline-container-org43d0f7d" class="outline-3">
+<h3 id="org43d0f7d">Parallel Computing Frameworks and libraries</h3>
+<div class="outline-text-3" id="text-org43d0f7d">
 <ul class="org-ul">
 <li>MPI</li>
 <li>OpenMP</li>
@@ -743,9 +767,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-orgb13c6f0" class="outline-3">
-<h3 id="orgb13c6f0">Parallel File Systems</h3>
-<div class="outline-text-3" id="text-orgb13c6f0">
+<div id="outline-container-org88eb98d" class="outline-3">
+<h3 id="org88eb98d">Parallel File Systems</h3>
+<div class="outline-text-3" id="text-org88eb98d">
 <ul class="org-ul">
 <li>Lustre</li>
 <li>GPFS</li>
@@ -754,9 +778,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-org543a2d5" class="outline-3">
-<h3 id="org543a2d5">Operating Systems</h3>
-<div class="outline-text-3" id="text-org543a2d5">
+<div id="outline-container-org09c8682" class="outline-3">
+<h3 id="org09c8682">Operating Systems</h3>
+<div class="outline-text-3" id="text-org09c8682">
 <ul class="org-ul">
 <li>Linux (many distributions)</li>
 </ul>
@@ -764,13 +788,13 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-org4dafa1c" class="outline-2">
-<h2 id="org4dafa1c">EDUCATION</h2>
-<div class="outline-text-2" id="text-org4dafa1c">
+<div id="outline-container-org59f50ff" class="outline-2">
+<h2 id="org59f50ff">EDUCATION</h2>
+<div class="outline-text-2" id="text-org59f50ff">
 </div>
-<div id="outline-container-orgb594f16" class="outline-3">
-<h3 id="orgb594f16">Colorado School of Mines, Golden, CO</h3>
-<div class="outline-text-3" id="text-orgb594f16">
+<div id="outline-container-org3706d5f" class="outline-3">
+<h3 id="org3706d5f">Colorado School of Mines, Golden, CO</h3>
+<div class="outline-text-3" id="text-org3706d5f">
 <ul class="org-ul">
 <li>Degree -  <b>Ph.D.</b> in Engineering Systems</li>
 <li>Specialty - Thermo-fluid systems</li>
@@ -782,9 +806,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-org8cf7c87" class="outline-3">
-<h3 id="org8cf7c87">Colorado School of Mines, Golden, CO</h3>
-<div class="outline-text-3" id="text-org8cf7c87">
+<div id="outline-container-org13d97a1" class="outline-3">
+<h3 id="org13d97a1">Colorado School of Mines, Golden, CO</h3>
+<div class="outline-text-3" id="text-org13d97a1">
 <ul class="org-ul">
 <li>Degree - <b>M.Sc.</b> in Engineering Systems | 2001 |</li>
 <li>Specialty - Thermo-fluid systems</li>
@@ -794,9 +818,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-org4ea5042" class="outline-3">
-<h3 id="org4ea5042">Colorado School of Mines, Golden, Co</h3>
-<div class="outline-text-3" id="text-org4ea5042">
+<div id="outline-container-orgf57be51" class="outline-3">
+<h3 id="orgf57be51">Colorado School of Mines, Golden, Co</h3>
+<div class="outline-text-3" id="text-orgf57be51">
 <ul class="org-ul">
 <li>Degree - <b>B.Sc.</b>  Engineering</li>
 <li>Specialty - Mechanical</li>
@@ -807,22 +831,22 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-org8e214e1" class="outline-2">
-<h2 id="org8e214e1">PUBLICATIONS</h2>
-<div class="outline-text-2" id="text-org8e214e1">
+<div id="outline-container-org6b73c20" class="outline-2">
+<h2 id="org6b73c20">PUBLICATIONS</h2>
+<div class="outline-text-2" id="text-org6b73c20">
 </div>
-<div id="outline-container-orgc7f7d0f" class="outline-3">
-<h3 id="orgc7f7d0f">BOOK CHAPTERS AND ARTICLES</h3>
-<div class="outline-text-3" id="text-orgc7f7d0f">
+<div id="outline-container-orgbf222d0" class="outline-3">
+<h3 id="orgbf222d0">BOOK CHAPTERS AND ARTICLES</h3>
+<div class="outline-text-3" id="text-orgbf222d0">
 <ol class="org-ol">
 <li>J-P Delplanque, S. B. Johnson, L. L. Shaw, and Y. Zhou, Spray Deposition and coating processes, in <span class="underline">CRC Materials Processing Handbook</span> (section on Microstructure change processes), Eds. J. R. Groza, E. J. Lavernia, and J. F. Shackelford, CRC, 2006.</li>
 </ol>
 </div>
 </div>
 
-<div id="outline-container-org59fdffd" class="outline-3">
-<h3 id="org59fdffd">REFEREED ARCHIVAL PUBLICATIONS</h3>
-<div class="outline-text-3" id="text-org59fdffd">
+<div id="outline-container-orgce3d899" class="outline-3">
+<h3 id="orgce3d899">REFEREED ARCHIVAL PUBLICATIONS</h3>
+<div class="outline-text-3" id="text-orgce3d899">
 <ol class="org-ol">
 <li>K. M. McHugh, Y. Lin, Y. Zhou, S. B. Johnson, J.-P. Delplanque, and E. J. Lavernia, <i>Microstructure Treatment of 2124 Al</i>, Materials Science and Engineering A, Vol. 447, pp. 26-34, 2008.</li>
 
@@ -831,9 +855,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-org105466f" class="outline-3">
-<h3 id="org105466f">CONFERENCE PAPERS AND PRESENTATIONS</h3>
-<div class="outline-text-3" id="text-org105466f">
+<div id="outline-container-orgbe035e8" class="outline-3">
+<h3 id="orgbe035e8">CONFERENCE PAPERS AND PRESENTATIONS</h3>
+<div class="outline-text-3" id="text-orgbe035e8">
 <ol class="org-ol">
 <li>S. B. Johnson and J.-P. Delplanque, <i>Seeking an Optimum Droplet Size Distribution for Water-Mist Fire Suppression</i>, Paper #07F-44. 2007 Fall meeting of the Western States Sections of the Combustion Institute, Livermore, CA, October 16 &amp; 17, 2007.</li>
 
@@ -884,9 +908,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-orgf80b475" class="outline-3">
-<h3 id="orgf80b475">Other Publications</h3>
-<div class="outline-text-3" id="text-orgf80b475">
+<div id="outline-container-orga9ef027" class="outline-3">
+<h3 id="orga9ef027">Other Publications</h3>
+<div class="outline-text-3" id="text-orga9ef027">
 <ol class="org-ol">
 <li>S. B. Johnson, <span class="underline">Droplet Spread, Rebound and Splash</span>, Ph. D. Dissertation, Colorado School of Mines, Engineering Division, 2005.</li>
 
@@ -895,9 +919,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 
-<div id="outline-container-orgea78fe3" class="outline-3">
-<h3 id="orgea78fe3">Patents</h3>
-<div class="outline-text-3" id="text-orgea78fe3">
+<div id="outline-container-org2ac759c" class="outline-3">
+<h3 id="org2ac759c">Patents</h3>
+<div class="outline-text-3" id="text-org2ac759c">
 <ol class="org-ol">
 <li>S. Madasu and Samuel B. Johnson. <i>Evaluating Fluid Flow in a Wellbore</i>. Halliburton Energy Services, Inc., assignee. Patent US 20130346035 A1. 26 Dec. 2013.</li>
 </ol>
@@ -905,9 +929,9 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 
 
-<div id="outline-container-org74f85bc" class="outline-3">
-<h3 id="org74f85bc">Pending Patent Applications</h3>
-<div class="outline-text-3" id="text-org74f85bc">
+<div id="outline-container-org26da04f" class="outline-3">
+<h3 id="org26da04f">Pending Patent Applications</h3>
+<div class="outline-text-3" id="text-org26da04f">
 <ol class="org-ol">
 <li>S. B. Johnson, A. Lin, D. M. Copeland. <i>Preconditioning a Global Model of a Subterranean Region</i>. Halliburton Energy Services, Inc., assignee. Application 14/144/113, 30 Dec. 2013.</li>
 
@@ -922,7 +946,7 @@ Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working kn
 </div>
 </div>
 <div id="postamble" class="status">
-<p class="date">Created: 2024-04-07 Sun 21:18</p>
+<p class="date">Created: 2024-09-15 Sun 20:06</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

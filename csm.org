@@ -1,8 +1,7 @@
 ** [[https://www.mines.edu/][Colorado School of Mines]]
-| Title                | Organization                                    |    Period |
-|----------------------+-------------------------------------------------+-----------|
-| *Doctoral Fellow*    | Center for Combustion and Environmental Science | 2001-2005 |
-| *Research Assistant* | Center for Combustion and Environmental Science | 1999-2001 |
+| Title             | Organization                                     |    Period |
+|-------------------+--------------------------------------------------+-----------|
+| *Research Fellow* | Center for Combustion and Environmental Science  | 2001-2005 |
 
 In collaboration with the University of California, Irvine, and Idaho
 National Laboratory, developed advanced analytical and numerical
@@ -25,9 +24,3 @@ interdisciplinary project encompassed:
  - Conducting molecular dynamics simulations to explore contact line
    dynamics, providing insights into molecular-level interactions and
    effects on the casting process.
-
-This work contributed significantly to the field of materials
-engineering by advancing the capabilities for simulating and
-understanding the spray-based strip casting process, with potential
-implications for manufacturing efficiency and enhanced material
-properties.
