@@ -1,26 +1,19 @@
 ** [[https://www.mines.edu/][Colorado School of Mines]]
 | Title             | Organization                                     |    Period |
 |-------------------+--------------------------------------------------+-----------|
-| *Research Fellow* | Center for Combustion and Environmental Science  | 2001-2005 |
+| *Doctoral Fellow* | Center for Combustion and Environmental Science  | 2001-2005 |
 
 In collaboration with the University of California, Irvine, and Idaho
-National Laboratory, developed advanced analytical and numerical
-models to innovate a spray-based strip casting process. This
-interdisciplinary project encompassed:
+National Laboratory, developed analytical and numerical models for a
+spray-based strip casting process. This project included:
 
  - Design and implementation of two and three-dimensional interfacial
-   flow solvers, incorporating complex phenomena such as heat transfer
-   and phase change (solidification), to accurately simulate the strip
-   casting process.
+   flow solvers with heat transfer and phase change (solidification)
+   to simulate the strip casting process.
 
- - Development of an analytical model for oblique droplet impact,
-   enhancing understanding of droplet behavior and interactions during
-   the spray process.
+ - Development of an analytical model for oblique droplet impact.
 
- - Creation of a comprehensive Lagrangian spray model to predict and
-   analyze the distribution and behavior of spray droplets in the
-   strip casting environment.
+ - Creation of a Lagrangian spray model to predict the distribution
+   and behavior of spray droplets in the strip casting environment.
 
- - Conducting molecular dynamics simulations to explore contact line
-   dynamics, providing insights into molecular-level interactions and
-   effects on the casting process.
+ - Molecular dynamics simulations of contact line dynamics.

@@ -5,12 +5,12 @@
 | *Technical Advisor*                | Software Architecture & Design Team | 2012-2014 |
 | *Principal Technical Professional* | Engineering Modeling and Simulation | 2010-2012 |
 
- - Led the design of a modular simulation system for complex physics, enabling scalable development and significantly enhancing system maintainability and evolability.
+ - Led the design of a modular simulation system for coupled physics that supports independent development of its modules.
 
- - Developed and optimized mathematical models for simulating advanced physical processes, including hydraulic fracturing, and created tools for algorithmic improvements and automatic differentiation.
+ - Developed and optimized mathematical models for simulating physical processes, including hydraulic fracturing, and created a library for automatic differentiation.
 
- - Achieved groundbreaking reductions in processing times and memory usage through algorithm optimization, parallelization, and system tuning on pre-existing software.
+ - Reduced the processing times and memory usage of existing software through algorithm optimization, parallelization, and system tuning.
 
- - Formulated best practices for scientific software development, promoting rigorous review processes and enhancing organizational standards in computational science.
+ - Wrote best practices for scientific software development, including review processes for computational science.
 
- - Applied text mining and NLP techniques to bolster data analytics for well stimulation effectiveness, driving insights from unstructured data.
+ - Applied text mining and NLP techniques to unstructured data to assess well stimulation effectiveness.

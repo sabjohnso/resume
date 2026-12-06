@@ -6,19 +6,19 @@
  - Contributed to the build-out of the International ETF trade system
    with the Core Research team.
 
- - Integrated ML frameworks into the trading platform, showcasing deep
-   learning models for limit order book analysis with the Core
-   Research team.
+ - As the sole developer, integrated ML frameworks into the trading
+   platform. Developed deep learning models for limit order book
+   analysis with the Core Research team.
 
- - Refined the trading platform's model engine for enhanced accuracy
-   and optimization visibility with the Futures Engineering/Alpha
+ - Improved the accuracy and the optimization visibility of the
+   trading platform's model engine with the Futures Engineering/Alpha
    Recon team.
 
  - Implemented low-latency feed handlers and adapters for multiple
    financial exchanges.
 
- - Developed data processing pipelines and a unique transformation
+ - Developed data processing pipelines and a protocol transformation
    application using Python, C++, and Racket.
 
- - Authored a Python library for efficient data operations, tripling
-   model fitting efficiency and achieving 600 GB/s peak read rates.
+ - Authored a Python library for data operations, tripling model
+   fitting efficiency and achieving 600 GB/s peak read rates.

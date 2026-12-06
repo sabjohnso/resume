@@ -4,10 +4,8 @@
 | *Postdoctoral Researcher* | Center for Computational Science and Engineering | 2005-2006 |
 | *Lecturer*                | Mechanical and Aerospace Engineering Department  | 2005-2006 |
 
- - As a postdoctoral researcher, spearheaded multiphase fluid flow
-   simulations for various applications and mentored undergraduates in
-   related research.
+ - As a postdoctoral researcher, led multiphase fluid flow simulations
+   for various applications and mentored undergraduates in related
+   research.
 
- - As a lecturer, effectively taught thermodynamics and fluid
-   dynamics, employing innovative teaching strategies to facilitate
-   student learning.
+ - As a lecturer, taught thermodynamics and fluid dynamics.

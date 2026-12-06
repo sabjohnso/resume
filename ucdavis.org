@@ -5,17 +5,11 @@
 | *Lecturer*                | Mechanical and Aerospace Engineering Department  | 2005-2006 |
 
  - Led research on the numerical simulation of multiphase fluid flows,
-   focusing on diverse applications such as materials processing, fire
-   suppression, and contagion spreading. This work pushed the
-   boundaries of current understanding and contributed to advancements
-   in each application area.
+   with applications in materials processing, fire suppression, and
+   contagion spreading.
 
  - Supervised and mentored graduate and undergraduate students in
-   research projects related to multiphase fluid flow
-   simulations. Guided students through project planning, execution,
-   and analysis, fostering their academic growth and research
-   capabilities.
+   research projects on multiphase fluid flow simulations, through
+   project planning, execution, and analysis.
 
- - Taught introductory courses in thermodynamics and fluid dynamics,
-   delivering complex concepts in an accessible and engaging
-   manner.
+ - Taught introductory courses in thermodynamics and fluid dynamics.

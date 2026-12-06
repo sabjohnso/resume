@@ -4,16 +4,13 @@
 | *Lead Engineer*   | Engineering Services | 2007-2010 |
 | *Senior Engineer* | Engineering Services | 2006-2007 |
 
- - Delivered expert consulting services in thermal and fluid analysis
-   across multiple industries, including automotive, marine, nuclear, and
-   oil & gas. Utilized CD-adapco's cutting-edge numerical simulation
-   software and leveraged a variety of high-performance computing
-   clusters to solve complex engineering challenges.
+ - Consulted on thermal and fluid analysis for the automotive, marine,
+   nuclear, and oil & gas industries, using CD-adapco's numerical
+   simulation software on a variety of high-performance computing
+   clusters.
 
- - Spearheaded the integration of client-specific and third-party
-   software solutions with CD-adapco's advanced solvers, enhancing
-   tool interoperability and computational capabilities, using C++, C
-   and Fortran.
+ - Integrated client-specific and third-party software with
+   CD-adapco's solvers, using C++ and Fortran.
 
- - Engineered bespoke numerical models tailored to specific project
-   requirements using C++, C and Fortran as dictated by client needs.
+ - Developed numerical models for specific project requirements in
+   C++ and Fortran, as dictated by client needs.

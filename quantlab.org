@@ -1,45 +1,41 @@
 #+INCLUDE: quantlab-positions.org
 
- - Implemented low-latency machine learning modeling techniques for
-   production trading in Quantlab's production equities trade system.
+ - Implemented low-latency machine learning modeling techniques in
+   Quantlab's production equities trade system.
 
  - Contributed to the build-out of Quantlab's International ETF trade
    system.
 
- - I played a central role in the integration of various machine learning
-   frameworks into Quantlab's cutting-edge trading/research platform,
-   including PyTorch and LightGBM, with the capability of compiling
-   models to highly optimized binaries for low-latency inference
-   during trading, enhancing the platform's research-to-production
-   capabilities.
+ - As the sole developer, integrated machine learning frameworks,
+   including PyTorch and LightGBM, into Quantlab's trading/research
+   platform. The integration compiles models to optimized binaries for
+   low-latency inference during trading.
 
- - Demonstrated the capabilities of Quantlab's trading/research platform
-   with PyTorch integration by developing instrument agnostic deep
-   learning models for price movement prediction through limit order
-   book data.
+ - Developed instrument-agnostic deep learning models that predict
+   price movement from limit order book data, using the PyTorch
+   integration of the platform.
 
  - Overhauled the model engine of Quantlab's newest trading and
-   research platform, focusing on improving calculation accuracy,
-   consistency, and performance visibility, to enable more
-   effective profiling and performance optimization, and to ensure
-   the verifiability of research calculations.
+   research platform to improve calculation accuracy and consistency,
+   to make performance visible for profiling and optimization, and to
+   make research calculations verifiable.
 
  - Authored a package implementing the ~Executor~ protocol from
-   Python's ~concurrent.futures~ module for offloading tasks from
-   Quantlab's trading/research platform to its HPC systems for efficient
-   sampling, fitting, and simulation workflows.
+   Python's ~concurrent.futures~ module for offloading sampling,
+   fitting, and simulation tasks from Quantlab's trading/research
+   platform to its HPC systems.
 
- - Optimized the IO for Quantlab's research platform, achieving a 66%
-   reduction in the execution time of research workflows with reading
-   rates exceeding 600GB/s on Quantlab's Vast file system.
+ - Optimized the IO for Quantlab's research platform, reducing the
+   execution time of research workflows by 66% with read rates
+   exceeding 600GB/s on Quantlab's Vast file system.
 
- - Developed low-latency C++ market feed handlers for multiple US equity
-   exchanges and designed adapters to integrate modern feed handlers
-   with legacy systems, significantly improving data processing speed
-   and reliability.
+ - Developed low-latency C++ market feed handlers for multiple US
+   equity exchanges and designed adapters to integrate modern feed
+   handlers with legacy systems.
 
- - Implemented and improved data aggregation and processing pipelines using Python
-   and C++. Designed and developed a unique application for the
-   isomorphic transformation of binary protocol specifications across
-   multiple proprietary DSLs and JSON, employing Racket for the
-   implementation.
+ - Implemented and improved data aggregation and processing pipelines
+   using Python and C++.
+
+ - Developed an application in Racket for the isomorphic
+   transformation of binary protocol specifications across multiple
+   proprietary DSLs and JSON.

@@ -5,41 +5,29 @@
 | *Technical Advisor*                | Software Architecture & Design Team | 2012-2014 |
 | *Principal Technical Professional* | Engineering Modeling and Simulation | 2010-2012 |
 
- - Designed and developed a high-performance simulation system in C tailored
-   for integrating disparate, yet tightly coupled physical phenomena,
-   and introduced a modular architecture that isolated individual
-   model components from each other and from the system's solver,
-   enhancing independent module development for various physical
-   systems. This strategic decoupling significantly bolstered
-   maintainability and paved the way for the maintainable evolution of
-   projects leveraging the system.
+ - Designed and developed a high-performance simulation system in C
+   for disparate, tightly coupled physical phenomena. Its modular
+   architecture isolates the model components from each other and from
+   the solver, so that modules for different physical systems can be
+   developed independently.
 
- - Engineered mathematical models to simulate intricate physical
-   systems pertinent to hydraulic fracturing and other  production
-   enhancement techniques in C and C++.
+ - Developed mathematical models in C and C++ to simulate physical
+   systems in hydraulic fracturing and other production enhancement
+   techniques.
 
- - Developed novel algorithms for the automated classification and
-   index reduction of differential-algebraic equation systems,
-   alongside  the development of a comprehensive library for automatic
-   differentiation.
+ - Developed algorithms for the automated classification and index
+   reduction of differential-algebraic equation systems, and a library
+   for automatic differentiation.
 
- - Implemented advanced algorithmic enhancements, parallelization
-   strategies, compiler parameter optimization, and fine-grained
-   performance tuning techniques to improve existing model and solver
-   efficiencies. Achievements include dramatically reducing processing
-   times and memory demands by multiple orders of magnitude, setting new
-   performance benchmarks.
+ - Improved existing models and solvers through algorithmic changes,
+   parallelization, compiler parameter optimization, and performance
+   tuning, reducing processing times and memory demands by multiple
+   orders of magnitude.
 
- - Actively contributed to elevating organizational standards by
-   formulating and disseminating best practice guidelines for
-   scientific software development. These guidelines encompassed
-   comprehensive reviews of physical assumptions, numerical methods,
-   and software implementations, fostering an environment of
-   excellence and innovation among computational scientists.
+ - Wrote and distributed best practice guidelines for scientific
+   software development, covering reviews of physical assumptions,
+   numerical methods, and software implementations.
 
- - Leveraged text mining and natural language processing to support
-   data analytics projects, enhancing the assessment of well
-   stimulation effectiveness. This interdisciplinary approach
-   facilitated the extraction of actionable insights from unstructured
-   government mandated data filing, adding value to strategic
-   decision-making processes.
+ - Applied text mining and natural language processing to
+   unstructured, government-mandated data filings to assess the
+   effectiveness of well stimulation.

@@ -3,23 +3,16 @@
 |-------------------------------+---------------------------------------------+-----------|
 | *Graduate Research Assistant* | Computational and Computer Science Division | 2000-2001 |
 
- - Collaborated within a multidisciplinary team on the development of a
-   comprehensive multi-physics solver, designed to accurately simulate
-   casting processes specific to the defense industry. This involved
-   the numerical modeling of interfacial fluid flow, heat transfer
-   with phase change, chemistry, electromagnetics, solid mechanics,
-   all integrated to predict their complex interactions during casting
-   processes, enhancing the predictive capabilities of the lab and
-   simulation fidelity.
+ - Collaborated within a multidisciplinary team on the development of
+   a multi-physics solver to simulate casting processes specific to
+   the defense industry. The solver models interfacial fluid flow,
+   heat transfer with phase change, chemistry, electromagnetics, and
+   solid mechanics, and their interactions during casting.
 
- - Conducted innovative research aimed at eliminating grid-induced
-   anisotropy, ensuring more accurate and reliable simulations. This
-   work involved developing and testing novel algorithms to mitigate
-   the effects of grid orientation on simulation outcomes.
+ - Conducted research to eliminate grid-induced anisotropy, developing
+   and testing algorithms that mitigate the effects of grid
+   orientation on simulation results.
 
- - Cooperated in research efforts to significantly reduce numerically
-   induced spurious currents, particularly those arising from the
-   numerical treatment of fluid interfaces. This was achieved through
-   the formulation and application of advanced numerical methods,
-   enhancing the solver's ability to capture the dynamics of fluid
-   interfaces with high fidelity.
+ - Cooperated in research to reduce numerically induced spurious
+   currents that arise from the numerical treatment of fluid
+   interfaces.

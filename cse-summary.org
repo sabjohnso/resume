@@ -5,9 +5,9 @@ physical systems. Across two decades in the energy industry,
 engineering consulting, and national laboratory research, I developed
 multi-physics solvers, mathematical models, and numerical methods for
 problems that include multiphase flow, heat transfer with phase
-change, and hydraulic fracturing. My expertise is particularly deep in
-numerical analysis and high-performance computing. Most recently, at
-Quantlab, I applied the same skills to low-latency trading systems and
-to machine learning in production. With a Ph.D. in Engineering Systems
-and a specialty in thermo-fluid systems, I work effectively on both
-sides of the divide between research and software development.
+change, and hydraulic fracturing. My expertise is in numerical
+analysis and high-performance computing. Most recently, at Quantlab, I
+applied the same skills to low-latency trading systems and to machine
+learning in production. I have a Ph.D. in Engineering Systems with a
+specialty in thermo-fluid systems, and I work on both sides of the
+divide between research and software development.
