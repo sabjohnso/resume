@@ -23,5 +23,6 @@
  - Developed data processing pipelines and a protocol transformation
    application using Python, C++, and Racket.
 
- - Authored a Python library for data operations, tripling model
-   fitting efficiency and achieving 600 GB/s peak read rates.
+ - Optimized the IO for the research platform, reducing the execution
+   time of research workflows by 66% with read rates exceeding
+   600 GB/s.

@@ -28,7 +28,7 @@
 
  - Optimized the IO for Quantlab's research platform, reducing the
    execution time of research workflows by 66% with read rates
-   exceeding 600GB/s on Quantlab's Vast file system.
+   exceeding 600 GB/s on Quantlab's Vast file system.
 
  - Developed low-latency C++ market feed handlers for multiple US
    equity exchanges and designed adapters to integrate modern feed
