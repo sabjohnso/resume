@@ -1,14 +1,17 @@
 #+INCLUDE: quantlab-positions.org
 
  - Implemented low-latency machine learning modeling techniques for
-   the production equities trade system with the Quant-Dev team.
+   the production equities trading system with the Quant-Dev team.
 
- - Contributed to the build-out of the International ETF trade system
-   with the Core Research team.
+ - Contributed to the build-out of the International ETF trading
+   system with the Core Research team.
 
- - As the sole developer, integrated ML frameworks into the trading
-   platform. Developed deep learning models for limit order book
-   analysis with the Core Research team.
+ - Integrated ML frameworks into model fitting with the Core Research
+   team. Compiled the fitted models to optimized binaries for
+   production trading.
+
+ - Developed deep learning models for limit order book analysis with
+   the Core Research team.
 
  - Improved the accuracy and the optimization visibility of the
    trading platform's model engine with the Futures Engineering/Alpha

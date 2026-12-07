@@ -1,15 +1,16 @@
 #+INCLUDE: quantlab-positions.org
 
  - Implemented low-latency machine learning modeling techniques in
-   Quantlab's production equities trade system.
+   Quantlab's production equities trading system.
 
- - Contributed to the build-out of Quantlab's International ETF trade
-   system.
+ - Contributed to the build-out of Quantlab's International ETF
+   trading system.
 
- - As the sole developer, integrated machine learning frameworks,
-   including PyTorch and LightGBM, into Quantlab's trading/research
-   platform. The integration compiles models to optimized binaries for
-   low-latency inference during trading.
+ - Integrated machine learning frameworks, including PyTorch and
+   LightGBM, into Quantlab's trading/research platform for model
+   fitting, and wrote software that compiles the fitted models to
+   optimized binaries for low-latency inference in production
+   trading.
 
  - Developed instrument-agnostic deep learning models that predict
    price movement from limit order book data, using the PyTorch
