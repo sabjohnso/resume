@@ -9,6 +9,10 @@
 
 - Prototyping Languages :: Mathematica, Julia, Python, MATLAB/Octave
 
+** Low-Latency Development
+- Wrote ~tracey_mctraceface~, a profiling tool that uses Intel
+  Processor Trace (Intel PT) to trace low-latency applications.
+
 ** Machine Learning Frameworks and Libraries
 - PyTorch
 - TensorFlow
