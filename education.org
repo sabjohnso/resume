@@ -2,23 +2,21 @@
 
 ** Colorado School of Mines, Golden, CO
 
-- Degree -  *Ph.D.* in Engineering Systems
+- Degree - *Ph.D.* in Engineering Systems
 - Specialty - Thermo-fluid systems
-- Minor - Computer Science and Applied Mathematics 
+- Minor - Computer Science and Applied Mathematics
 - Year - 2005
 - Dissertation - Droplet Spread, Rebound and Splash
-- GPA - 4.0
 
 ** Colorado School of Mines, Golden, CO
 
-- Degree - *M.Sc.* in Engineering Systems | 2001 |
+- Degree - *M.Sc.* in Engineering Systems
 - Specialty - Thermo-fluid systems
+- Year - 2001
 - Thesis - Modeling and Numerical Simulation of Droplet Spreading and Solidification after Impact on a Solid Substrate
-- GPA - 4.0
-  
+
 ** Colorado School of Mines, Golden, CO
 
-- Degree - *B.Sc.*  Engineering
+- Degree - *B.Sc.* in Engineering
 - Specialty - Mechanical
 - Year - 1999
-- GPA - 3.3
