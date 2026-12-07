@@ -12,6 +12,14 @@
 ** Low-Latency Development
 - Wrote ~tracey_mctraceface~, a profiling tool that uses Intel
   Processor Trace (Intel PT) to trace low-latency applications.
+- AVX, AVX-512, and VNNI intrinsics
+- Linux ~perf~
+- Cache profiling and management
+- Software pipelining
+- Software-pipelined vectorized tree traversal
+
+** Compiler Infrastructure
+- Clang/LLVM
 
 ** Machine Learning Frameworks and Libraries
 - PyTorch
