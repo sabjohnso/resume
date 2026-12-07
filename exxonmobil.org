@@ -10,7 +10,7 @@
    understanding of process stratigraphy.
 
  - Developed a C++ static reflection library that automatically
-   interfaces C++ applications with Python and Matlab, for
+   interfaces C++ applications with Python and MATLAB, for
    ExxonMobil's turbidity current simulation software.
 
  - Designed a format for the sediment data produced by the simulation

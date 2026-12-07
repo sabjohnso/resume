@@ -7,7 +7,7 @@
 - Functional Languages ::  Racket, Scheme (R5RS, R6RS, R7RS), Common Lisp,
   Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working knowledge only)
 
-- Prototyping Languages ::  Mathematica, Julia, Python, MatLab/Octave
+- Prototyping Languages ::  Mathematica, Julia, Python, MATLAB/Octave
 
 ** Machine Learning Frameworks and Libraries
 - PyTorch

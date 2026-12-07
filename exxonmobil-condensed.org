@@ -4,7 +4,7 @@
 | *Computational Fluids Scientist* | Upstream Integrated Solutions | 2020-2021    |
 | *Advanced HPC Developer*         | High Performance Computing    | 2016-2019    |
 
- - Developed a C++ static reflection library that automatically interfaces C++ applications with Python and Matlab.
+ - Developed a C++ static reflection library that automatically interfaces C++ applications with Python and MATLAB.
 
  - Developed a modeling and simulation abstraction system and a declarative domain-specific language (DSL) for partial differential equations (PDEs) and stencil computations, using [[https://clang.llvm.org/][Clang/LLVM]] and [[https://racket-lang.org/][Racket]].
 

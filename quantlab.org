@@ -39,4 +39,4 @@
 
  - Developed an application in Racket for the isomorphic
    transformation of binary protocol specifications across multiple
-   proprietary DSLs and JSON.
+   proprietary domain-specific languages (DSLs) and JSON.
