@@ -8,7 +8,7 @@
    with applications in materials processing, fire suppression, and
    contagion spreading.
 
- - Supervised and mentored graduate and undergraduate students in
+ - Supervised and mentored undergraduate and graduate students in
    research projects on multiphase fluid flow simulations, through
    project planning, execution, and analysis.
 

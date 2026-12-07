@@ -5,7 +5,7 @@
 | *Lecturer*                | Mechanical and Aerospace Engineering Department  | 2005-2006 |
 
  - As a postdoctoral researcher, led multiphase fluid flow simulations
-   for various applications and mentored undergraduates in related
-   research.
+   for various applications and mentored undergraduate and graduate
+   students in related research.
 
  - As a lecturer, taught thermodynamics and fluid dynamics.
