@@ -7,28 +7,28 @@
    trading system.
 
  - Integrated machine learning frameworks, including PyTorch and
-   LightGBM, into Quantlab's trading/research platform for model
-   fitting, and wrote software that compiles the fitted models to
-   optimized binaries for low-latency inference in production
-   trading.
+   LightGBM, into Quantlab's integrated trading and research platform
+   for model fitting, and wrote software that compiles the fitted
+   models to optimized binaries for low-latency inference in
+   production trading.
 
  - Developed instrument-agnostic deep learning models that predict
    price movement from limit order book data, using the PyTorch
    integration of the platform.
 
- - Overhauled the model engine of Quantlab's newest trading and
+ - Overhauled the model engine of Quantlab's integrated trading and
    research platform to improve calculation accuracy and consistency,
    to make performance visible for profiling and optimization, and to
    make research calculations verifiable.
 
  - Authored a package implementing the ~Executor~ protocol from
    Python's ~concurrent.futures~ module for offloading sampling,
-   fitting, and simulation tasks from Quantlab's trading/research
-   platform to its HPC systems.
+   fitting, and simulation tasks from Quantlab's integrated trading
+   and research platform to its HPC systems.
 
- - Optimized the IO for Quantlab's research platform, reducing the
-   execution time of research workflows by 66% with read rates
-   exceeding 600 GB/s on Quantlab's Vast file system.
+ - Optimized the IO for Quantlab's integrated trading and research
+   platform, reducing the execution time of research workflows by 66%
+   with read rates exceeding 600 GB/s on Quantlab's Vast file system.
 
  - Developed low-latency C++ market feed handlers for multiple US
    equity exchanges and designed adapters to integrate modern feed

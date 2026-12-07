@@ -14,8 +14,8 @@
    the Core Research team.
 
  - Improved the accuracy and the optimization visibility of the
-   trading platform's model engine with the Futures Engineering/Alpha
-   Recon team.
+   integrated trading and research platform's model engine with the
+   Futures Engineering/Alpha Recon team.
 
  - Implemented low-latency feed handlers and adapters for multiple
    financial exchanges.
@@ -23,6 +23,6 @@
  - Developed data processing pipelines and a protocol transformation
    application using Python, C++, and Racket.
 
- - Optimized the IO for the research platform, reducing the execution
-   time of research workflows by 66% with read rates exceeding
-   600 GB/s.
+ - Optimized the IO for the integrated trading and research platform,
+   reducing the execution time of research workflows by 66% with read
+   rates exceeding 600 GB/s.
