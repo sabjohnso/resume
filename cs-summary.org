@@ -6,7 +6,7 @@ production equities trading system, developed C++ market feed
 handlers, and wrote software that compiles PyTorch and LightGBM
 models to optimized binaries for low-latency inference in production
 trading. Before Quantlab, I spent two decades developing
-high-performance scientific software in C++, C, and Fortran. I have a
+high-performance scientific software in C++ and C. I have a
 Ph.D. in Engineering Systems and expertise in numerical analysis, and
 I work on both sides of the divide between quantitative research and
 production software development.
