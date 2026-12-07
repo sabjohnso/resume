@@ -13,6 +13,7 @@
 - Wrote ~tracey_mctraceface~, a profiling tool that uses Intel
   Processor Trace (Intel PT) to trace low-latency applications.
 - AVX, AVX-512, and VNNI intrinsics
+- Kernel bypass with OpenOnload
 - Linux ~perf~
 - Cache profiling and management
 - Software pipelining
