@@ -14,7 +14,7 @@
 % <<< dimensions/margins
 \raggedbottom
 \raggedright
-\setlength{\tabcolsep}{0in}
+\setlength{\tabcolsep}{0.15in}
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
@@ -37,17 +37,23 @@
 
 %% Section Headings, etc.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\renewcommand{\section}[1]{
-  \@startsection{section}{1}{0pt}{0pt}{0pt}{\normalfont}*{}
-  {
-    \large \colorbox{mygrey}{
-      \begin{minipage}
-        {\textwidth-0.175in}
-        {\textbf{#1 \vphantom{p\^{E}}}}
-      \end{minipage}
-    }
-  }
-}
+% The section title is in a grey box that has the width of the text.
+% titlesec gives the title to \ressectionbox as its argument. This
+% format applies to \section and to \section*, which the org-mode
+% export writes when the headings have no numbers.
+\newcommand{\ressectionbox}[1]{%
+  \colorbox{mygrey}{%
+    \parbox{\dimexpr\textwidth-2\fboxsep\relax}{#1\vphantom{p\^{E}}}}}
+
+\titleformat{\section} %command
+            [block] %shape
+            {\large\bfseries} %format
+            {} %label
+            {0pt} %sep
+            {\ressectionbox} %before-code
+            [] %after-code
+
+\titlespacing{\section}{0pt}{10pt}{4pt}
 
 \titleformat{\subsection} %command
             [block] %shape

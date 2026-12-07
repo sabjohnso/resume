@@ -1,52 +1,13 @@
 * Computing Skills
 
-** Programming Languages
-
-- Native Languages :: C++ (modern), C, Fortran (77 and recent standards)
-
-- Functional Languages :: Racket, Scheme (R5RS, R6RS, R7RS), Common Lisp,
-  Clojure, Haskell, OCaml
-
-- Interpreted Languages :: Python
-
-- Prototyping Languages :: Mathematica, Julia, MATLAB/Octave
-
-** Low-Latency Development
-- Wrote ~tracey_mctraceface~, a profiling tool that uses Intel
-  Processor Trace (Intel PT) to trace low-latency applications.
-- AVX, AVX-512, and VNNI intrinsics
-- Kernel bypass with OpenOnload
-- Linux ~perf~
-- Cache profiling and management
-- Software pipelining
-- Software-pipelined vectorized tree traversal
-
-** Compiler Infrastructure
-- Clang/LLVM
-
-** Machine Learning Frameworks and Libraries
-- PyTorch
-- TensorFlow
-- LightGBM
-- Scikit-Learn
-
-** Containerization
-- Docker
-- Singularity (Apptainer)
-
-** Parallel Computing Frameworks and Libraries
-- MPI
-- OpenMP
-- C++ thread support library
-- POSIX Threads
-- CUDA
-
-** Parallel File Systems
-
-- Lustre
-- GPFS
-- Vast
-
-** Operating Systems
-
-- Linux (many distributions)
+- *Native Languages:* C++ (modern), C, Fortran (77 and recent standards)
+- *Functional Languages:* Racket, Scheme (R5RS, R6RS, R7RS), Common Lisp, Clojure, Haskell, OCaml
+- *Interpreted Languages:* Python
+- *Prototyping Languages:* Mathematica, Julia, MATLAB/Octave
+- *Low-Latency Development:* AVX, AVX-512, and VNNI intrinsics, kernel bypass with OpenOnload, Linux ~perf~, cache profiling and management, software pipelining, and software-pipelined vectorized tree traversal. Wrote ~tracey_mctraceface~, a profiling tool that uses Intel Processor Trace (Intel PT) to trace low-latency applications.
+- *Compiler Infrastructure:* Clang/LLVM
+- *Machine Learning Frameworks and Libraries:* PyTorch, TensorFlow, LightGBM, Scikit-Learn
+- *Containerization:* Docker, Singularity (Apptainer)
+- *Parallel Computing Frameworks and Libraries:* MPI, OpenMP, C++ thread support library, POSIX Threads, CUDA
+- *Parallel File Systems:* Lustre, GPFS, Vast
+- *Operating Systems:* Linux (many distributions)

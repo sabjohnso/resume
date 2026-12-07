@@ -1,4 +1,5 @@
 ** [[https://www.quantlab.com][Quantlab]]
+| <20> | <33> | <16> |
 | Title                | Organization                    | Period         |
 |----------------------+---------------------------------+----------------|
 | *Software Developer* | Quant-Dev                       | 2026 - Present |

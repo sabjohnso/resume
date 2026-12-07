@@ -56,7 +56,7 @@
 *HPC/Edge-Dev*
 
  - Implemented and improved data aggregation and processing pipelines
-   using Python and C++.
+   using C++ and Python.
 
  - Developed an application in Racket for the isomorphic
    transformation of binary protocol specifications across multiple

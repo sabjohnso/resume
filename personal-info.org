@@ -2,4 +2,3 @@
 #+MACRO: PHONE 631.944.2665
 #+MACRO: ADDRESS Houston, TX
 #+MACRO: EMAILADDRESS [[mailto:samuel.johnson.jobs@gmail.com][samuel.johnson.jobs@gmail.com]]
-#+MACRO: HEADER | {{{ADDRESS}}} | {{{PHONE}}} | {{{EMAILADDRESS}}} |

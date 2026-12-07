@@ -9,7 +9,7 @@
 
 #+TITLE:{{{FULL}}}
 
-{{{HEADER}}}
+#+INCLUDE: header.org
 
 #+INCLUDE: cs-summary.org
 
