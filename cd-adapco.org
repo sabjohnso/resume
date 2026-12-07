@@ -1,8 +1,4 @@
-** [[https://www.sw.siemens.com/][Analysis and Design Applications Company (CD-adapco), now part of Siemens]]
-| Title             | Organization         |    Period |
-|-------------------+----------------------+-----------|
-| *Lead Engineer*   | Engineering Services | 2007-2010 |
-| *Senior Engineer* | Engineering Services | 2006-2007 |
+#+INCLUDE: cd-adapco-positions.org :minlevel 2
 
  - Consulted on thermal and fluid analysis for the automotive, marine,
    nuclear, and oil & gas industries, using CD-adapco's numerical

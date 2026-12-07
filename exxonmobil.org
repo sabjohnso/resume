@@ -1,8 +1,4 @@
-** [[https://www.exxonmobil.com][ExxonMobil]]
-| Title                            | Organization                  |    Period |
-|----------------------------------+-------------------------------+-----------|
-| *Computational Fluids Scientist* | Upstream Integrated Solutions | 2020-2021 |
-| *Advanced HPC Developer*         | High Performance Computing    | 2016-2019 |
+#+INCLUDE: exxonmobil-positions.org :minlevel 2
 
  - Developed software for the numerical simulation of turbidity
    currents with extensions to the hyperbolic shallow water equations,

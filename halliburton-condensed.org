@@ -1,9 +1,4 @@
-** [[http://www.halliburton.com][Halliburton Energy Services, Inc]]
-| Title                              | Organization                        |    Period |
-|------------------------------------+-------------------------------------+-----------|
-| *Technical Advisor*                | Advanced Computational Sciences     |      2015 |
-| *Technical Advisor*                | Software Architecture & Design Team | 2012-2014 |
-| *Principal Technical Professional* | Engineering Modeling and Simulation | 2010-2012 |
+#+INCLUDE: halliburton-positions.org :minlevel 2
 
  - Designed and developed a modular simulation system for coupled physics that supports independent development of its modules.
 

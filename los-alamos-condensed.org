@@ -1,7 +1,4 @@
-** [[http://www.lanl.gov][Los Alamos National Laboratory]]
-| Title                         | Organization                                |    Period |
-|-------------------------------+---------------------------------------------+-----------|
-| *Graduate Research Assistant* | Computational and Computer Science Division | 2000-2001 |
+#+INCLUDE: los-alamos-positions.org :minlevel 2
 
  - Collaborated on developing a multi-physics solver for casting process simulations.
 

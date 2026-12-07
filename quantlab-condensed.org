@@ -1,4 +1,4 @@
-#+INCLUDE: quantlab-positions.org
+#+INCLUDE: quantlab-positions.org :minlevel 2
 
  - Integrated XGBoost into model fitting for the production equities
    trading system with the Quant-Dev team, and wrote code generation

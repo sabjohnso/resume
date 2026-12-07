@@ -1,0 +1,5 @@
+** [[https://www.exxonmobil.com][ExxonMobil]]
+| Title                            | Organization                  |    Period |
+|----------------------------------+-------------------------------+-----------|
+| *Computational Fluids Scientist* | Upstream Integrated Solutions | 2020-2021 |
+| *Advanced HPC Developer*         | High Performance Computing    | 2016-2019 |

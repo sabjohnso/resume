@@ -1,8 +1,4 @@
-** [[https://www.mines.edu/][Colorado School of Mines]]
-| Title                | Organization                                    |    Period |
-|----------------------+-------------------------------------------------+-----------|
-| *Doctoral Fellow*    | Center for Combustion and Environmental Science | 2001-2005 |
-| *Research Assistant* | Center for Combustion and Environmental Science | 1999-2001 |
+#+INCLUDE: csm-positions.org :minlevel 2
 
 Collaborated with the University of California, Irvine, and Idaho National Laboratory on the development of a spray-based strip casting process. Contributions included:
 

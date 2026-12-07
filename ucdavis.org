@@ -1,8 +1,4 @@
-** [[http://ucdavis.edu/][University of California, Davis]]
-| Title                     | Organization                                     |    Period |
-|---------------------------+--------------------------------------------------+-----------|
-| *Postdoctoral Researcher* | Center for Computational Science and Engineering | 2005-2006 |
-| *Lecturer*                | Mechanical and Aerospace Engineering Department  | 2005-2006 |
+#+INCLUDE: ucdavis-positions.org :minlevel 2
 
  - Led research on the numerical simulation of multiphase fluid flows,
    with applications in materials processing, fire suppression, and
