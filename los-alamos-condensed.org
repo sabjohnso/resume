@@ -1,5 +1,5 @@
 #+INCLUDE: los-alamos-positions.org :minlevel 2
 
- - Collaborated on developing a multi-physics solver for casting process simulations.
-
- - Conducted research to eliminate grid-induced anisotropy and reduce spurious currents in fluid interface treatments.
+ - Collaborated on a multi-physics solver for the simulation of
+   casting processes, and conducted research to eliminate grid-induced
+   anisotropy and reduce spurious currents at fluid interfaces.

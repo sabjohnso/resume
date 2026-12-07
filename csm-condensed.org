@@ -1,9 +1,7 @@
 #+INCLUDE: csm-positions.org :minlevel 2
 
-Collaborated with the University of California, Irvine, and Idaho National Laboratory on the development of a spray-based strip casting process. Contributions included:
-
- - 2D and 3D flow solvers for heat transfer and solidification.
-
- - Analytical model for oblique droplet impact and a Lagrangian spray model.
-
- - Molecular dynamics simulations for contact line dynamics research.
+ - Developed analytical and numerical models for a spray-based strip
+   casting process, in collaboration with the University of
+   California, Irvine, and Idaho National Laboratory: 2D and 3D flow
+   solvers with heat transfer and solidification, a Lagrangian spray
+   model, and molecular dynamics simulations of contact lines.

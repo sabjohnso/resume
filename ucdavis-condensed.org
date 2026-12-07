@@ -1,7 +1,5 @@
 #+INCLUDE: ucdavis-positions.org :minlevel 2
 
- - As a postdoctoral researcher, led multiphase fluid flow simulations
-   for various applications and mentored undergraduate and graduate
-   students in related research.
-
- - As a lecturer, taught thermodynamics and fluid dynamics.
+ - Led research on the numerical simulation of multiphase fluid flows,
+   mentored undergraduate and graduate students, and taught
+   thermodynamics and fluid dynamics.

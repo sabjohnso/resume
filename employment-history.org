@@ -8,8 +8,8 @@
 
 #+INCLUDE: cd-adapco.org  
   
-#+INCLUDE: ucdavis.org
-  
-#+INCLUDE: los-alamos.org
+#+INCLUDE: ucdavis-condensed.org
 
-#+INCLUDE: csm.org
+#+INCLUDE: los-alamos-condensed.org
+
+#+INCLUDE: csm-condensed.org
