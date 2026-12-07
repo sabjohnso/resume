@@ -1,7 +1,11 @@
 #+INCLUDE: quantlab-positions.org
 
- - Implemented low-latency machine learning modeling techniques for
-   the production equities trading system with the Quant-Dev team.
+ - Integrated XGBoost into model fitting for the production equities
+   trading system with the Quant-Dev team, and wrote code generation
+   software that produces static, latency-optimized models for
+   production trading. Implemented a library that generates
+   low-latency neural network code from ONNX models, with automatic
+   hardware-dependent tuning.
 
  - Contributed to the build-out of the International ETF trading
    system with the Core Research team.
