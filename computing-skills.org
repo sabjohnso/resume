@@ -2,12 +2,12 @@
 
 ** Programming Languages
 
-- Native Languages :: - C++ (modern), C, Fortran (77 and recent standards)
+- Native Languages :: C++ (modern), C, Fortran (77 and recent standards)
 
-- Functional Languages ::  Racket, Scheme (R5RS, R6RS, R7RS), Common Lisp,
-  Clojure,  Haskell (basic working knowledge only), OCaml, Scala (basic working knowledge only)
+- Functional Languages :: Racket, Scheme (R5RS, R6RS, R7RS), Common Lisp,
+  Clojure, Haskell (basic working knowledge only), OCaml, Scala (basic working knowledge only)
 
-- Prototyping Languages ::  Mathematica, Julia, Python, MATLAB/Octave
+- Prototyping Languages :: Mathematica, Julia, Python, MATLAB/Octave
 
 ** Machine Learning Frameworks and Libraries
 - PyTorch
@@ -19,7 +19,7 @@
 - Docker
 - Singularity (Apptainer)
 
-** Parallel Computing Frameworks and libraries
+** Parallel Computing Frameworks and Libraries
 - MPI
 - OpenMP
 - C++ thread support library

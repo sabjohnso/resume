@@ -1,16 +1,16 @@
-* PUBLICATIONS
+* Publications
 
-** BOOK CHAPTERS AND ARTICLES
+** Book Chapters and Articles
 
 1. J-P Delplanque, S. B. Johnson, L. L. Shaw, and Y. Zhou, Spray Deposition and coating processes, in _CRC Materials Processing Handbook_ (section on Microstructure change processes), Eds. J. R. Groza, E. J. Lavernia, and J. F. Shackelford, CRC, 2006.
 
-** REFEREED ARCHIVAL PUBLICATIONS
+** Refereed Archival Publications
 
 2. K. M. McHugh, Y. Lin, Y. Zhou, S. B. Johnson, J.-P. Delplanque, and E. J. Lavernia, /Microstructure Treatment of 2124 Al/, Materials Science and Engineering A, Vol. 447, pp. 26-34, 2008.
 
 1. K. M. McHugh, J-P Delplanque, S. B. Johnson, E. J. Lavernia, Y. Zhou, and Y. Lin, /Spray Rolling Aluminum Alloy Strip/, Materials Science and Engineering A, Vol. 383, pp. 96- 106, 2004.
 
-** CONFERENCE PAPERS AND PRESENTATIONS
+** Conference Papers and Presentations
 
 22. S. B. Johnson and J.-P. Delplanque, /Seeking an Optimum Droplet Size Distribution for Water-Mist Fire Suppression/, Paper #07F-44. 2007 Fall meeting of the Western States Sections of the Combustion Institute, Livermore, CA, October 16 & 17, 2007. 
 
