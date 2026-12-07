@@ -10,7 +10,12 @@
    tuning.
 
  - Contributed to the build-out of Quantlab's International ETF
-   trading system.
+   trading system, a distributed, mid-latency application on the
+   integrated trading and research platform. The system trades
+   exchange-traded funds (ETFs) on multiple exchanges in the United
+   States and Hong Kong, hedges with their constituents, and triggers
+   orders across instruments and exchanges from multiple market
+   feeds. Wrote the trade simulator for the system.
 
  - Integrated machine learning frameworks, including PyTorch and
    LightGBM, into Quantlab's integrated trading and research platform

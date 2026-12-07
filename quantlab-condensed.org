@@ -8,7 +8,10 @@
    hardware-dependent tuning.
 
  - Contributed to the build-out of the International ETF trading
-   system with the Core Research team.
+   system with the Core Research team: a distributed, mid-latency
+   system that trades exchange-traded funds (ETFs) in the United
+   States and Hong Kong and hedges with their constituents. Wrote the
+   trade simulator for the system.
 
  - Integrated machine learning frameworks into model fitting with the
    Core Research team. Compiled the fitted models to optimized
