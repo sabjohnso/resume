@@ -6,14 +6,14 @@
 - Specialty - Thermo-fluid systems
 - Minor - Computer Science and Applied Mathematics 
 - Year - 2005
-- Dissertation - Droplet Splash, Spread and Bounce
+- Dissertation - Droplet Spread, Rebound and Splash
 - GPA - 4.0
 
 ** Colorado School of Mines, Golden, CO
 
 - Degree - *M.Sc.* in Engineering Systems | 2001 |
 - Specialty - Thermo-fluid systems
-- Thesis - Modeling and Numerical Simulation of Droplet Spreading and Solidification after  Impingement on a Cold Substrate
+- Thesis - Modeling and Numerical Simulation of Droplet Spreading and Solidification after Impact on a Solid Substrate
 - GPA - 4.0
   
 ** Colorado School of Mines, Golden, CO

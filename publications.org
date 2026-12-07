@@ -60,7 +60,7 @@
 
 2. S. B. Johnson, _Droplet Spread, Rebound and Splash_, Ph. D. Dissertation, Colorado School of Mines, Engineering Division, 2005.
 
-1. S. B. Johnson, _Modeling and Numerical Simulation of Droplet Spreading and Solidification after Impinging on a Solid Substrate_, Master of Science Thesis, Colorado School of Mines, Engineering Division, 2005.
+1. S. B. Johnson, _Modeling and Numerical Simulation of Droplet Spreading and Solidification after Impact on a Solid Substrate_, Master of Science Thesis, Colorado School of Mines, Engineering Division, 2001.
 
 ** Patents
 
