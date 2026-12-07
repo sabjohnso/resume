@@ -40,7 +40,6 @@
 - C++ thread support library
 - POSIX Threads
 - CUDA
-- OpenCL
 
 ** Parallel File Systems
 
