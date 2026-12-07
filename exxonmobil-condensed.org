@@ -12,4 +12,4 @@
 
  - Created a vectorization strategy that resolved the contention between vectorization and data locality, improving computational efficiency.
 
- - Led the analysis and optimization of proprietary seismic imaging and inversion software, improving the utilization of the HPC systems.
+ - Led the analysis and optimization of both ray-based and wave-based seismic imaging and inversion software, improving the utilization of the HPC systems.
