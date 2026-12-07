@@ -7,7 +7,9 @@
 - Functional Languages :: Racket, Scheme (R5RS, R6RS, R7RS), Common Lisp,
   Clojure, Haskell, OCaml
 
-- Prototyping Languages :: Mathematica, Julia, Python, MATLAB/Octave
+- Interpreted Languages :: Python
+
+- Prototyping Languages :: Mathematica, Julia, MATLAB/Octave
 
 ** Low-Latency Development
 - Wrote ~tracey_mctraceface~, a profiling tool that uses Intel
