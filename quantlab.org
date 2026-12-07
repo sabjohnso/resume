@@ -1,5 +1,7 @@
 #+INCLUDE: quantlab-positions.org :minlevel 2
 
+*Quant-Dev*
+
  - Integrated XGBoost into the model fitting process of Quantlab's
    production equities trading system, and wrote code generation
    software that produces static, latency-optimized models for
@@ -8,6 +10,8 @@
  - Implemented a library that generates low-latency code for neural
    networks from ONNX models, with automatic hardware-dependent
    tuning.
+
+*Core Research*
 
  - Contributed to the build-out of Quantlab's International ETF
    trading system, a distributed, mid-latency application on the
@@ -27,6 +31,8 @@
    price movement from limit order book data, using the PyTorch
    integration of the platform.
 
+*Futures Engineering/Alpha-Recon*
+
  - Overhauled the model engine of Quantlab's integrated trading and
    research platform to improve calculation accuracy and consistency,
    to make performance visible for profiling and optimization, and to
@@ -41,9 +47,13 @@
    platform, reducing the execution time of research workflows by 66%
    with read rates exceeding 600 GB/s on Quantlab's Vast file system.
 
+*Flex-Dev*
+
  - Developed low-latency C++ market feed handlers for multiple US
    equity exchanges and designed adapters to integrate modern feed
    handlers with legacy systems.
+
+*HPC/Edge-Dev*
 
  - Implemented and improved data aggregation and processing pipelines
    using Python and C++.

@@ -24,12 +24,14 @@
    integrated trading and research platform's model engine with the
    Futures Engineering/Alpha-Recon team.
 
+ - Optimized the IO for the integrated trading and research platform
+   with the Futures Engineering/Alpha-Recon team, reducing the
+   execution time of research workflows by 66% with read rates
+   exceeding 600 GB/s.
+
  - Implemented low-latency feed handlers and adapters for multiple
-   financial exchanges.
+   financial exchanges with the Flex-Dev team.
 
  - Developed data processing pipelines and a protocol transformation
-   application using Python, C++, and Racket.
-
- - Optimized the IO for the integrated trading and research platform,
-   reducing the execution time of research workflows by 66% with read
-   rates exceeding 600 GB/s.
+   application using Python, C++, and Racket with the HPC/Edge-Dev
+   team.
