@@ -13,6 +13,6 @@
    and testing algorithms that mitigate the effects of grid
    orientation on simulation results.
 
- - Cooperated in research to reduce numerically induced spurious
+ - Conducted research to reduce numerically induced spurious
    currents that arise from the numerical treatment of fluid
    interfaces.
