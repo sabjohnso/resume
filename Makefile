@@ -9,7 +9,7 @@
 
 EMACS ?= emacs
 
-RESUMES := resume resume-condensed resume-cse
+RESUMES := resume resume-condensed resume-cse resume-cse-condensed
 PDFS    := $(RESUMES:=.pdf)
 
 # Each resume includes other org files, and LaTeX reads resume.sty.

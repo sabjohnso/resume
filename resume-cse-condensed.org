@@ -1,0 +1,14 @@
+#+SETUPFILE: resume-setup.org
+
+
+#+TITLE:{{{FULL}}}
+
+#+INCLUDE: header.org
+
+#+INCLUDE: cse-summary.org
+
+#+INCLUDE: employment-history-condensed.org
+
+#+INCLUDE: computing-skills.org
+
+#+INCLUDE: education.org
