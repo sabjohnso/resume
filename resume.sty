@@ -11,6 +11,13 @@
 \RequirePackage[empty]{fullpage}
 % >>>
 
+% <<< lists
+% The lists have less vertical space than the LaTeX default, so that
+% the resume uses fewer pages.
+\RequirePackage{enumitem}
+\setlist{topsep=2pt,itemsep=1pt,parsep=0pt}
+% >>>
+
 % <<< dimensions/margins
 \raggedbottom
 \raggedright
@@ -18,6 +25,11 @@
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
+% Each page has its number in the bottom margin. The text area keeps
+% the size that the "empty" option of fullpage gives. The page number
+% is below the text and does not touch the last line.
+\pagestyle{plain}
+\setlength{\footskip}{24pt}
 %% \addtolength{\topmargin}{-0.5in}
 % >>>
 
