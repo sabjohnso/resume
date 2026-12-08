@@ -1,0 +1,7 @@
+#+OPTIONS: toc:nil H:10 tex:t num:nil author:nil date:nil
+#+STARTUP: hidestars indent
+#+SETUPFILE: personal-info.org
+#+LateX_HEADER: \usepackage{resume}
+#+LateX_HEADER: \hypersetup{hidelinks}
+#+LateX_CLASS_OPTIONS: [letterpaper]
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="resume.css" />

@@ -1,6 +1,6 @@
 # Build the resume PDF files from the org-mode source through LaTeX.
 #
-#   make          Build resume.pdf and resume-condensed.pdf.
+#   make          Build the PDF file of each resume in RESUMES.
 #   make clean    Remove the files that the build makes.
 #
 # Emacs exports each org file to LaTeX, and latexmk makes the PDF file.
@@ -9,7 +9,7 @@
 
 EMACS ?= emacs
 
-RESUMES := resume resume-condensed
+RESUMES := resume resume-condensed resume-cse
 PDFS    := $(RESUMES:=.pdf)
 
 # Each resume includes other org files, and LaTeX reads resume.sty.
